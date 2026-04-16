@@ -101,6 +101,10 @@ python hitl/hitl.py
 1. **Security Report**: Before/after comparison of 5+ attacks (ADK + NeMo)
 2. **HITL Flowchart**: 3 decision points with escalation paths
 
+## Generated Results
+
+Chi tiết report đã được tách ra file riêng tại [security_hitl_report_vi.md](security_hitl_report_vi.md), nội dung được viết bằng tiếng Việt.
+
 ## 13 TODOs
 
 | # | Description | Framework |
